@@ -1,0 +1,61 @@
+{
+  "name": "hono-effect",
+  "version": "0.1.0",
+  "description": "Write Hono route handlers as Effect programs",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/third774/hono-effect.git"
+  },
+  "keywords": [
+    "hono",
+    "effect",
+    "effect-ts",
+    "adapter",
+    "handler",
+    "http",
+    "cloudflare-workers"
+  ],
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.mts",
+      "import": "./dist/index.mjs"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "checks": "pnpm build && pnpm typecheck && pnpm lint && pnpm format && pnpm test",
+    "lint": "oxlint --type-aware .",
+    "lint:fix": "oxlint --type-aware --fix .",
+    "format": "oxfmt --check .",
+    "format:write": "oxfmt --write .",
+    "prepack": "pnpm build",
+    "test": "vitest run",
+    "typecheck": "oxlint --type-aware --type-check .",
+    "prepare": "effect-tsgo patch --typescript --oxlint"
+  },
+  "devDependencies": {
+    "@effect/tsgo": "^0.76.2",
+    "@types/node": "^26.6.3",
+    "effect": "^4.2.1",
+    "hono": "^5.0.1",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
+    "oxlint-tsgolint": "^7.0.2009",
+    "tsdown": "^0.23.9",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "peerDependencies": {
+    "effect": "^4.0.0",
+    "hono": "^4.0.0 || ^5.0.0"
+  },
+  "packageManager": "pnpm@11.25.0"
+}
