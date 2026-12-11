@@ -39,6 +39,18 @@ importers:
         specifier: ^5.1.2
         version: 5.1.2(@types/node@26.6.11)(vite@8.4.2(@types/node@26.6.11))
 
+  examples/migration:
+    dependencies:
+      effect:
+        specifier: ^4.2.1
+        version: 4.2.1
+      hono:
+        specifier: ^5.0.1
+        version: 5.0.1
+      hono-effect:
+        specifier: workspace:*
+        version: link:../..
+
 packages:
 
   '@effect/tsgo-darwin-arm64@0.76.2':

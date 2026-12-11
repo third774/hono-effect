@@ -1,3 +1,6 @@
+packages:
+  - examples/*
+
 minimumReleaseAgeExclude:
   - '@effect/tsgo-darwin-arm64@0.76.2'
   - '@effect/tsgo-darwin-x64@0.76.2'

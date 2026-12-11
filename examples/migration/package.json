@@ -1,0 +1,15 @@
+{
+  "name": "hono-effect-example-migration",
+  "version": "0.0.0",
+  "private": true,
+  "description": "A Hono app in the middle of a migration to Effect with hono-effect",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "effect": "^4.2.1",
+    "hono": "^5.0.1",
+    "hono-effect": "workspace:*"
+  }
+}
